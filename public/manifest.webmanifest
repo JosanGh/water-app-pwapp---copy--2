@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "MattBees Water App",
+  "short_name": "MattBees Water",
+  "description": "Offline-ready company water operations application",
+  "icons": [
+    {
+      "src": "/mattbees-water-app.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "background_color": "#0B3B45",
+  "theme_color": "#0B3B45",
+  "display": "standalone",
+  "orientation": "portrait"
+}

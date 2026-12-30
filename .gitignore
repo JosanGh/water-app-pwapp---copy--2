@@ -1,0 +1,105 @@
+# ==============================================================================
+# 1. Dependencies & Package Managers
+# ==============================================================================
+node_modules/
+jspm_packages/
+web_modules/
+
+# Package manager & System logs
+logs/
+*.log
+*.syslog
+*.pid
+*.seed
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==============================================================================
+# 2. Build & Distribution Outputs
+# ==============================================================================
+dist/
+dist-ssr/
+build/
+out/
+.next/
+.serverless/
+*.tsbuildinfo
+
+# ==============================================================================
+# 3. Environment Variables, Secrets & Credentials
+# ==============================================================================
+.env
+.env.*
+!.env.example
+!.env.template
+
+# API Keys, Certificates, Credentials
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+*.p12
+client_secret*.json
+serviceAccountKey.json
+supabase-keys.json
+
+# ==============================================================================
+# 4. Databases, Local Storage & Dumps
+# ==============================================================================
+*.db
+*.sql
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+
+# Supabase Local CLI & Cache state
+.supabase/
+supabase/.temp/
+supabase/.branches/
+
+# ==============================================================================
+# 5. Editor & IDE Directories (VS Code, JetBrains, etc.)
+# ==============================================================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+.idea/
+*.iws
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+*~
+
+# ==============================================================================
+# 6. Operating System Files & Testing/Coverage Caches
+# ==============================================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+*.local
+coverage/
+.nyc_output/
+.playwright/
+test-results/
+cypress/videos/
+cypress/screenshots/
+.cache/
+.eslintcache
+.turbo/
+.vercel/
+.fake
